@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بنيان سوفتوير: أنظمة محاسبة ومواقع للشركات</title>
+<meta name="description" content="بنيان سوفتوير: أنظمة محاسبة وإدارة للشركات، ومواقع تعريفية احترافية. ٧٠٠٠ جنيه شامل الاستضافة. التصميم الأول توافق عليه قبل الدفع.">
+<meta property="og:title" content="بنيان سوفتوير: أنظمة محاسبة ومواقع للشركات">
+<meta property="og:description" content="أنظمة محاسبة وإدارة، ومواقع شركات احترافية. ٧٠٠٠ جنيه شامل الاستضافة.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b08'/%3E%3Ctext x='32' y='45' font-size='36' font-family='serif' fill='%23e3b04b' text-anchor='middle'%3Eب%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b0a08;
+    --panel:#14110d;
+    --panel-2:#1b1712;
+    --gold:#e3b04b;
+    --gold-soft:#f0cd85;
+    --text:#f4efe6;
+    --muted:#a89e8d;
+    --line:#2a241b;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Segoe UI","Noto Kufi Arabic","Tahoma",system-ui,-apple-system,sans-serif;
+    line-height:1.75;
+    font-size:17px;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(11,10,8,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:.2px}
+  .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(160deg,#f3cf85,#c8912f);
+    color:#1a1408;display:grid;place-items:center;font-weight:800;font-size:19px;
+  }
+  .brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:2px;line-height:1}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    background:linear-gradient(160deg,#f3cf85,#d5a03c);
+    color:#1a1408;text-decoration:none;font-weight:700;
+    padding:13px 22px;border-radius:12px;border:0;
+    box-shadow:0 8px 24px rgba(227,176,75,.18);
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn.ghost{background:transparent;color:var(--gold-soft);border:1px solid #3a3020;box-shadow:none}
+  .btn.sm{padding:10px 16px;font-size:15px;border-radius:10px}
+
+  /* hero */
+  .hero{padding:44px 0 8px;position:relative;overflow:hidden}
+  .hero:before{
+    content:"";position:absolute;inset:-30% -10% auto -10%;height:420px;
+    background:radial-gradient(600px 240px at 50% 0%,rgba(227,176,75,.16),transparent 70%);
+    pointer-events:none;
+  }
+  .kicker{
+    display:inline-block;font-size:13px;letter-spacing:1px;color:var(--gold-soft);
+    border:1px solid #3a3020;border-radius:999px;padding:6px 14px;margin-bottom:18px;
+  }
+  h1{font-size:clamp(30px,7vw,52px);line-height:1.25;margin:0 0 14px;font-weight:800}
+  h1 span{color:var(--gold)}
+  .lead{font-size:clamp(17px,4.2vw,20px);color:#ded6c8;margin:0 0 26px;max-width:46ch}
+  .price{
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    background:var(--panel);border:1px solid var(--line);border-radius:16px;
+    padding:16px 18px;margin:0 0 22px;max-width:420px;
+  }
+  .price b{font-size:34px;color:var(--gold);line-height:1}
+  .price span{color:var(--muted);font-size:15px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .note{color:var(--muted);font-size:14px;margin:0}
+
+  /* section */
+  section{padding:38px 0}
+  h2{font-size:clamp(22px,5vw,30px);margin:0 0 8px;font-weight:800}
+  .sub{color:var(--muted);margin:0 0 22px;font-size:16px}
+
+  /* shots */
+  .shots{display:grid;gap:18px}
+  figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  figure img{width:100%;height:auto}
+  figcaption{padding:12px 16px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+  @media(min-width:760px){
+    .shots{grid-template-columns:1fr 1fr}
+  }
+
+  /* features */
+  .grid{display:grid;gap:14px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;
+  }
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+
+  /* offer */
+  .offer{
+    background:linear-gradient(180deg,var(--panel-2),var(--panel));
+    border:1px solid #3a3020;border-radius:20px;padding:26px 20px;text-align:center;
+  }
+  .offer h2{margin-bottom:10px}
+  .offer p{color:#ded6c8;margin:0 0 20px;font-size:17px}
+  .offer .big{font-size:clamp(26px,6vw,34px);color:var(--gold);font-weight:800;display:block;margin-bottom:6px}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .sticky-cta{display:none}
+  @media(max-width:640px){
+    .sticky-cta{
+      display:block;position:fixed;inset:auto 0 0 0;z-index:30;
+      padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+      background:rgba(11,10,8,.94);border-top:1px solid var(--line);
+    }
+    .sticky-cta .btn{width:100%}
+    body{padding-bottom:78px}
+    header .btn{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <span class="mark">ب</span>
+      <span>بنيان سوفتوير<small>BUNYAN SOFTWARE</small></span>
+    </div>
+    <a class="btn sm" href="https://wa.me/201225933893">واتساب</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="kicker">أنظمة ومواقع للشركات</span>
+      <h1>بنيان سوفتوير: <span>أنظمة محاسبة</span> ومواقع شركات</h1>
+      <p class="lead">بنبني نظام محاسبة وإدارة لشركتك: فواتير، عملاء وموردين، مخازن، وخزائن وتقارير، وبنبني موقع شركة احترافي بالعربي والإنجليزي. كله شغّال على النت من أول يوم.</p>
+      <div class="price">
+        <b>٧٠٠٠ جنيه</b>
+        <span>موقع شركة كامل، شامل الاستضافة</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/201225933893">كلمنا على واتساب</a>
+        <a class="btn ghost" href="#shots">شوف النظام</a>
+      </div>
+      <p class="note">التصميم الأول توافق عليه وبعدين نسلم.</p>
+    </div>
+  </div>
+
+  <section id="shots">
+    <div class="wrap">
+      <h2>من جوّه النظام</h2>
+      <p class="sub">سكرينات من نظام المحاسبة اللي بنسلّمه: عربي كامل من اليمين للشمال، وبيشتغل على الموبايل.</p>
+      <div class="shots">
+        <figure>
+          <img src="dashboard.jpg" alt="لوحة التحكم: إيرادات ومصروفات وفواتير متأخرة" loading="lazy">
+          <figcaption>لوحة التحكم: إيرادات ومصروفات، فواتير متأخرة، وأكبر العملاء</figcaption>
+        </figure>
+        <figure>
+          <img src="invoices.jpg" alt="قائمة فواتير البيع بالحالات والمبالغ" loading="lazy">
+          <figcaption>فواتير البيع: الحالة، المدفوع، والمتبقي لكل عميل</figcaption>
+        </figure>
+        <figure>
+          <img src="invoice-show.jpg" alt="تفاصيل فاتورة" loading="lazy">
+          <figcaption>الفاتورة نفسها: تفاصيل الأصناف والضريبة والإجمالي</figcaption>
+        </figure>
+        <figure>
+          <img src="cash.jpg" alt="الخزائن والبنوك وسندات القبض والصرف" loading="lazy">
+          <figcaption>الخزائن والبنوك: أرصدة وسندات قبض وصرف</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>النظام بيغطي إيه</h2>
+      <p class="sub">اللي أي شركة محتاجاه في الشغل اليومي، من غير إكسل ولا دفاتر. سعر النظام بيتحدد على حسب حجم الشغل، كلمنا وقولنا محتاج إيه.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>فواتير وعملاء وموردين</h3>
+          <p>فواتير بيع وشراء، حالات (مدفوعة / مرسلة / متأخرة)، وكشف حساب لكل عميل.</p>
+        </div>
+        <div class="card">
+          <h3>خزائن وبنوك</h3>
+          <p>أرصدة الخزائن والبنوك، سندات قبض وصرف، وتسجيل كل حركة بتاريخها.</p>
+        </div>
+        <div class="card">
+          <h3>مخازن وأصناف</h3>
+          <p>أرصدة الأصناف وحركتها، وربطها بالفواتير عشان الأرقام تفضل مظبوطة.</p>
+        </div>
+        <div class="card">
+          <h3>تقارير وأرباح</h3>
+          <p>إيرادات ومصروفات، صافي الربح، وفواتير متأخرة، قدامك على لوحة واحدة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="offer">
+        <h2>موقع شركة كمان، لو محتاجه</h2>
+        <p>موقع تعريفي بالعربي والإنجليزي: مشاريعك بالصور، بيانات الشركة، خريطة، ونموذج تواصل يوصل على واتساب.</p>
+        <span class="big">٧٠٠٠ جنيه شامل الاستضافة</span>
+        <p style="margin-bottom:20px">التصميم الأول توافق عليه وبعدين نسلم.</p>
+        <a class="btn" href="https://wa.me/201225933893">ابعتلنا على واتساب</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>بنيان سوفتوير: أنظمة محاسبة ومواقع للشركات</div>
+    <div><a href="https://wa.me/201225933893">wa.me/201225933893</a></div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn" href="https://wa.me/201225933893">كلمنا على واتساب، ٧٠٠٠ جنيه شامل الاستضافة</a>
+</div>
+
+</body>
+</html>
